@@ -14,11 +14,18 @@ almost everyone.
 36 candidate lines were drafted and scored 0–5 on each of the five published judge
 criteria (review voice + painful honesty; real joke from a recognizable adult truth;
 a specific adult experience named precisely; store-review complaint energy; few words,
-each earning its place). The top 6 went to a blind A/B against the real judge model
-(z-ai/glm-5.3-flash, reasoning effort high, published brief verbatim, every pair in
-both orders, house scoring), and the winner was checked for originality against the
-competition's live entries before being shipped. Full scoring in the build workdir's
-`CANDIDATES.md`; A/B log in `judge-ab.log`.
+each earning its place). A blind A/B of the top 6 against the real judge model
+(z-ai/glm-5.3-flash) was attempted and BLOCKED: the free OpenRouter key is exhausted
+(HTTP 402) and buying credits is not allowed, so the pick rests on criterion scores
+plus tie-break. The final pick — c24, 23/25 — was then checked for originality
+against the competition's live entries (full-field title check over 2,475
+submissions plus an artifact check over the fetched entries); both 24-point lines
+were demoted on evidence that their core joke was already held. Full scoring and
+the originality evidence in the build workdir's `CANDIDATES.md`; A/B log in
+`judge-ab.log`.
+
+The shipped line: "Zero stars. I now understand my parents' sigh, and it comes out of
+my own mouth every time I open a bill." (105 chars, 22 words, one line.)
 
 ## How it works
 
